@@ -1,3 +1,3 @@
 # nomcash screenshot
 
-![nomcash screenshot](https://raw.githubusercontent.com/nobodyinperson/nomcash/master/usr/share/doc/nomcash/screenshots/screenshot.png)
+![nomcash screenshot](https://github.com/nobodyinperson/nomcash/raw/master/usr/share/doc/nomcash/screenshots/screenshot.png)
